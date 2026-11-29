@@ -306,7 +306,71 @@ public class OrbitalCommand {
                                                     .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
                                                             .executes(ctx -> {
                                                                 NukeMk6Shot.Y_OFFSET = IntegerArgumentType.getInteger(ctx, "value");
-                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 offset height set to " + NukeMk6Shot.Y_OFFSET), false);
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 offset height set to " +
+                                                                        NukeMk6Shot.Y_OFFSET), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("BLAST_DELAY")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.BLAST_DELAY = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.BLAST_DELAY), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("BASE_SPEED")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.BASE_SPEED = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.BASE_SPEED), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("SPEED_STEP")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.SPEED_STEP = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.SPEED_STEP), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("BASE_COUNT")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.BASE_COUNT = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.BASE_COUNT), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("COUNT_STEP")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.COUNT_STEP = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.COUNT_STEP), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("START_VY")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.START_VY = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.START_VY), false);
+                                                                return 1;
+                                                            })
+                                                    )
+                                            )
+                                            .then(CommandManager.literal("END_VY")
+                                                    .then(CommandManager.argument("value", IntegerArgumentType.integer(0))
+                                                            .executes(ctx -> {
+                                                                NukeMk6Shot.END_VY = IntegerArgumentType.getInteger(ctx, "value");
+                                                                ctx.getSource().sendFeedback(() -> Text.literal("NukeMk6 TNT fuse set to " + NukeMk6Shot.END_VY), false);
                                                                 return 1;
                                                             })
                                                     )
